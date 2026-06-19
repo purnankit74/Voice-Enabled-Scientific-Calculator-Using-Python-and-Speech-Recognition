@@ -1,0 +1,2 @@
+# Voice-Enabled-Scientific-Calculator-Using-Python-and-Speech-Recognition
+"A smart scientific calculator that listens, calculates, and speaks the results." A smart calculator application that performs scientific operations through both manual input and voice commands. It leverages speech recognition to interpret user queries and text-to-speech to deliver results, providing a hands free &amp; interactive computing experience.
